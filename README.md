@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Yadmankoh
 - 👀 I’m interested in programming 
-- 🌱 I’m currently learning java/rust
+- 🌱 I’m currently learning js/ts
 - 💞️ I’m looking to collaborate --- idk bro
 - 📫 How to reach me --- write me on my email (yadmankoh0503@gmail.com)
 
